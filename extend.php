@@ -11,16 +11,16 @@
  * rather than after a script has run.
  */
 
-use Ernestdefoe\LogoManager\Api\Controller\BackupController;
-use Ernestdefoe\LogoManager\Api\Controller\DeleteLogoController;
-use Ernestdefoe\LogoManager\Api\Controller\EmailCopyController;
-use Ernestdefoe\LogoManager\Api\Controller\FaviconController;
-use Ernestdefoe\LogoManager\Api\Controller\ReportController;
-use Ernestdefoe\LogoManager\Api\Controller\UploadLogoController;
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Content\AdminArtPayload;
-use Ernestdefoe\LogoManager\Content\InjectLogoStyles;
-use Ernestdefoe\LogoManager\Provider;
+use ErnestDefoe\LogoManager\Api\Controller\BackupController;
+use ErnestDefoe\LogoManager\Api\Controller\DeleteLogoController;
+use ErnestDefoe\LogoManager\Api\Controller\EmailCopyController;
+use ErnestDefoe\LogoManager\Api\Controller\FaviconController;
+use ErnestDefoe\LogoManager\Api\Controller\ReportController;
+use ErnestDefoe\LogoManager\Api\Controller\UploadLogoController;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Content\AdminArtPayload;
+use ErnestDefoe\LogoManager\Content\InjectLogoStyles;
+use ErnestDefoe\LogoManager\Provider;
 use Flarum\Extend;
 
 return [

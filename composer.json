@@ -32,12 +32,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\LogoManager\\": "src/"
-        }
+            "ErnestDefoe\\LogoManager\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\LogoManager\\Tests\\": "tests/"
+            "ErnestDefoe\\LogoManager\\Tests\\": "tests/"
         }
     },
     "extra": {

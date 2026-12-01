@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Transfer;
+namespace ErnestDefoe\LogoManager\Transfer;
 
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Logo\Favicons;
-use Ernestdefoe\LogoManager\Logo\LogoStore;
-use Ernestdefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Logo\Favicons;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Season\Season;
 use Flarum\Settings\SettingsRepositoryInterface;
 use RuntimeException;
 

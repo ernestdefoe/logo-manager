@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Tests\integration\api;
+namespace ErnestDefoe\LogoManager\Tests\integration\api;
 
-use Ernestdefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Config;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;

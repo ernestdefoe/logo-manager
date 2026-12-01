@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Logo;
+namespace ErnestDefoe\LogoManager\Logo;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Contracts\Filesystem\Factory;

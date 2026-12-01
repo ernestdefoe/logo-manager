@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Api\Controller;
+namespace ErnestDefoe\LogoManager\Api\Controller;
 
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Logo\Favicons;
-use Ernestdefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Logo\Favicons;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Season;
+namespace ErnestDefoe\LogoManager\Season;
 
 /**
  * The seasonal artwork, drawn in code.

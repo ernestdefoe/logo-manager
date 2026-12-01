@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager;
+namespace ErnestDefoe\LogoManager;
 
-use Ernestdefoe\LogoManager\Logo\SeasonalEmailLogo;
+use ErnestDefoe\LogoManager\Logo\SeasonalEmailLogo;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Mail\EmailLogo;
 

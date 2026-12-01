@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Logo;
+namespace ErnestDefoe\LogoManager\Logo;
 
 use Illuminate\Contracts\Filesystem\Cloud;
 use Illuminate\Contracts\Filesystem\Factory;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Api\Controller;
+namespace ErnestDefoe\LogoManager\Api\Controller;
 
-use Ernestdefoe\LogoManager\Report\HealthReport;
+use ErnestDefoe\LogoManager\Report\HealthReport;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

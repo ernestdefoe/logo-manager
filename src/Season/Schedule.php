@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Season;
+namespace ErnestDefoe\LogoManager\Season;
 
 use DateTimeImmutable;
 use DateTimeZone;
-use Ernestdefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Config;
 
 /**
  * Decides which season, if any, is running right now.

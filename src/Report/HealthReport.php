@@ -1,15 +1,15 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Report;
+namespace ErnestDefoe\LogoManager\Report;
 
 use DateTimeImmutable;
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Logo\Dimensions;
-use Ernestdefoe\LogoManager\Logo\EmailCopy;
-use Ernestdefoe\LogoManager\Logo\Favicons;
-use Ernestdefoe\LogoManager\Logo\LogoStore;
-use Ernestdefoe\LogoManager\Season\Schedule;
-use Ernestdefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Logo\Dimensions;
+use ErnestDefoe\LogoManager\Logo\EmailCopy;
+use ErnestDefoe\LogoManager\Logo\Favicons;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Season\Schedule;
+use ErnestDefoe\LogoManager\Season\Season;
 use Flarum\Mail\EmailLogo;
 use Flarum\Settings\SettingsRepositoryInterface;
 

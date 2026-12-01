@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Api\Controller;
+namespace ErnestDefoe\LogoManager\Api\Controller;
 
-use Ernestdefoe\LogoManager\Transfer\Backup;
+use ErnestDefoe\LogoManager\Transfer\Backup;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

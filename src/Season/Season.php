@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Season;
+namespace ErnestDefoe\LogoManager\Season;
 
-use Ernestdefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Config;
 
 /**
  * One seasonal rule, normalised the same way the base config is.

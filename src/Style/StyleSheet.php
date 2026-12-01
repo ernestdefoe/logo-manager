@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Style;
+namespace ErnestDefoe\LogoManager\Style;
 
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Season\Decorations;
-use Ernestdefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Season\Decorations;
+use ErnestDefoe\LogoManager\Season\Season;
 
 /**
  * Turns the configuration into the stylesheet that is inlined into <head>.

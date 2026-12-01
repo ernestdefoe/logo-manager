@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Content;
+namespace ErnestDefoe\LogoManager\Content;
 
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Logo\Dimensions;
-use Ernestdefoe\LogoManager\Logo\Favicons;
-use Ernestdefoe\LogoManager\Logo\LogoStore;
-use Ernestdefoe\LogoManager\Season\Schedule;
-use Ernestdefoe\LogoManager\Season\Season;
-use Ernestdefoe\LogoManager\Style\StyleSheet;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Logo\Dimensions;
+use ErnestDefoe\LogoManager\Logo\Favicons;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Season\Schedule;
+use ErnestDefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Style\StyleSheet;
 use Flarum\Frontend\Document;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

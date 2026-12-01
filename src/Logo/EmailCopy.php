@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Logo;
+namespace ErnestDefoe\LogoManager\Logo;
 
-use Ernestdefoe\LogoManager\Config;
-use Ernestdefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Season\Season;
 use Flarum\Mail\EmailLogo;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Contracts\Container\Container;

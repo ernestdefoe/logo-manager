@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Tests\integration\api;
+namespace ErnestDefoe\LogoManager\Tests\integration\api;
 
-use Ernestdefoe\LogoManager\Config;
+use ErnestDefoe\LogoManager\Config;
 use Flarum\Mail\EmailLogo;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
@@ -292,7 +292,7 @@ class ToolsTest extends TestCase
     public function an_ico_favicon_is_stored_as_sent_only_when_well_formed()
     {
         $png = $this->png(32, 32);
-        $ico = \Ernestdefoe\LogoManager\Logo\Favicons::ico([$png]);
+        $ico = \ErnestDefoe\LogoManager\Logo\Favicons::ico([$png]);
 
         [$status, $body] = $this->post('/api/logo-manager/favicons/base', ['favicon' => $this->upload($ico, 'f.ico', 'image/x-icon')]);
         $this->assertSame(200, $status);

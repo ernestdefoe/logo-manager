@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Logo;
+namespace ErnestDefoe\LogoManager\Logo;
 
 use Intervention\Image\Interfaces\ImageInterface;
 use Psr\Http\Message\UploadedFileInterface;

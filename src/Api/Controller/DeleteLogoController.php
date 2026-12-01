@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Api\Controller;
+namespace ErnestDefoe\LogoManager\Api\Controller;
 
-use Ernestdefoe\LogoManager\Logo\EmailCopy;
-use Ernestdefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Logo\EmailCopy;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
 use Flarum\Http\RequestUtil;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Support\Arr;

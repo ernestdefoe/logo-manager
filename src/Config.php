@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\LogoManager;
+namespace ErnestDefoe\LogoManager;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 

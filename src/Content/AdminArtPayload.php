@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\LogoManager\Content;
+namespace ErnestDefoe\LogoManager\Content;
 
-use Ernestdefoe\LogoManager\Logo\LogoStore;
-use Ernestdefoe\LogoManager\Season\Decorations;
-use Ernestdefoe\LogoManager\Season\Schedule;
-use Ernestdefoe\LogoManager\Season\Season;
+use ErnestDefoe\LogoManager\Logo\LogoStore;
+use ErnestDefoe\LogoManager\Season\Decorations;
+use ErnestDefoe\LogoManager\Season\Schedule;
+use ErnestDefoe\LogoManager\Season\Season;
 use Flarum\Frontend\Document;
 use Psr\Http\Message\ServerRequestInterface as Request;
 
