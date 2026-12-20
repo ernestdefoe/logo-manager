@@ -638,7 +638,7 @@
   gap: 8px;
   flex: 1 1 auto;
   min-width: 0;
-  text-align: left;
+  text-align: start;
   font-size: 13px;
   font-weight: 600;
   color: var(--text-color);
@@ -724,14 +724,14 @@
   color: var(--alert-color, #ad6c00);
   font-size: 13px;
   font-weight: 600;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 
 .LogoManager-count {
   display: inline-block;
   min-width: 18px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   padding: 0 5px;
   border-radius: 9px;
   // A fixed red: some admin palettes make the danger background a pale
@@ -804,7 +804,7 @@
   }
   > .Button {
     align-self: center;
-    margin-left: auto;
+    margin-inline-start: auto;
   }
 
   &.is-error .icon {
